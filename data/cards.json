@@ -4,6 +4,309 @@
  "retrieved": "2026-12-06T14:46:03.686Z",
  "imgPrefix": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/",
  "count": 1408,
+ "corrections": [
+  {
+   "code": "RAD-009/167",
+   "name": "Antagonistic Apparatus",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Unit"
+  },
+  {
+   "code": "RAD-026/167",
+   "name": "Entrenched Boar",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Unit"
+  },
+  {
+   "code": "RAD-047/167",
+   "name": "Fanfare",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Spell"
+  },
+  {
+   "code": "RAD-034/167",
+   "name": "Hunker Down",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Spell"
+  },
+  {
+   "code": "RAD-041/167",
+   "name": "Hush",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Spell"
+  },
+  {
+   "code": "RAD-049/167",
+   "name": "Industrious Mechsmith",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Unit"
+  },
+  {
+   "code": "RAD-121/167",
+   "name": "One-Two Punch",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Spell"
+  },
+  {
+   "code": "RAD-104/167",
+   "name": "Pitiless Stalker",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Unit"
+  },
+  {
+   "code": "RAD-123/167",
+   "name": "Protector's Shield",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Gear"
+  },
+  {
+   "code": "RAD-134/167",
+   "name": "Raucous Anthem",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Spell"
+  },
+  {
+   "code": "RAD-127/167",
+   "name": "Rousing Display",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Spell"
+  },
+  {
+   "code": "RAD-006/167",
+   "name": "Scorched Earth",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Spell"
+  },
+  {
+   "code": "RAD-022/167",
+   "name": "Whirling Twirligig",
+   "field": "type",
+   "from": "(missing)",
+   "to": "Gear"
+  },
+  {
+   "code": "RAD-121/167",
+   "name": "One-Two Punch",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Order"
+  },
+  {
+   "code": "RAD-123/167",
+   "name": "Protector's Shield",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Order"
+  },
+  {
+   "code": "RAD-124/167",
+   "name": "Burn Away",
+   "field": "domain",
+   "from": "Body",
+   "to": "Order"
+  },
+  {
+   "code": "RAD-134/167",
+   "name": "Raucous Anthem",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Order"
+  },
+  {
+   "code": "RAD-093/167",
+   "name": "Disposal Expert",
+   "field": "domain",
+   "from": "Fury",
+   "to": "Chaos"
+  },
+  {
+   "code": "RAD-102/167",
+   "name": "Demon Shade",
+   "field": "domain",
+   "from": "Fury",
+   "to": "Chaos"
+  },
+  {
+   "code": "RAD-104/167",
+   "name": "Pitiless Stalker",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Chaos"
+  },
+  {
+   "code": "RAD-106/167",
+   "name": "The Good Stuff",
+   "field": "domain",
+   "from": "Body",
+   "to": "Chaos"
+  },
+  {
+   "code": "RAD-108/167",
+   "name": "Bushwhack Trap",
+   "field": "domain",
+   "from": "Fury",
+   "to": "Chaos"
+  },
+  {
+   "code": "RAD-111/167",
+   "name": "Mechanical Bandit",
+   "field": "domain",
+   "from": "Fury",
+   "to": "Chaos"
+  },
+  {
+   "code": "RAD-071/167",
+   "name": "Nazuman Ntofo",
+   "field": "domain",
+   "from": "Order",
+   "to": "Body"
+  },
+  {
+   "code": "RAD-073/167",
+   "name": "Pillaged Armory",
+   "field": "domain",
+   "from": "Calm",
+   "to": "Body"
+  },
+  {
+   "code": "RAD-081/167",
+   "name": "Elnuk Herd",
+   "field": "domain",
+   "from": "Fury",
+   "to": "Body"
+  },
+  {
+   "code": "RAD-047/167",
+   "name": "Fanfare",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Mind"
+  },
+  {
+   "code": "RAD-049/167",
+   "name": "Industrious Mechsmith",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Mind"
+  },
+  {
+   "code": "RAD-059/167",
+   "name": "Supernova",
+   "field": "domain",
+   "from": "Order",
+   "to": "Mind"
+  },
+  {
+   "code": "RAD-062/167",
+   "name": "Gravity Field",
+   "field": "domain",
+   "from": "Calm",
+   "to": "Mind"
+  },
+  {
+   "code": "RAD-067/167",
+   "name": "Clocktower Guardian",
+   "field": "domain",
+   "from": "Fury",
+   "to": "Mind"
+  },
+  {
+   "code": "RAD-024/167",
+   "name": "Blossoming Dreamroot",
+   "field": "domain",
+   "from": "Chaos",
+   "to": "Calm"
+  },
+  {
+   "code": "RAD-026/167",
+   "name": "Entrenched Boar",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Calm"
+  },
+  {
+   "code": "RAD-041/167",
+   "name": "Hush",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Calm"
+  },
+  {
+   "code": "RAD-001/167",
+   "name": "Amateur Demolitionist",
+   "field": "domain",
+   "from": "Chaos",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-003/167",
+   "name": "Bilgewater Tracker",
+   "field": "domain",
+   "from": "Body",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-004/167",
+   "name": "Brawl",
+   "field": "domain",
+   "from": "Chaos",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-006/167",
+   "name": "Scorched Earth",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-009/167",
+   "name": "Antagonistic Apparatus",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-012/167",
+   "name": "Runeblade Anvil",
+   "field": "domain",
+   "from": "Chaos",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-016/167",
+   "name": "Coalesced Energy",
+   "field": "domain",
+   "from": "Mind",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-017/167",
+   "name": "Detonation Amplifier",
+   "field": "domain",
+   "from": "Chaos",
+   "to": "Fury"
+  },
+  {
+   "code": "RAD-022/167",
+   "name": "Whirling Twirligig",
+   "field": "domain",
+   "from": "(missing)",
+   "to": "Fury"
+  }
+ ],
  "cards": [
   {
    "id": "unl-131-219",
@@ -888,7 +1191,7 @@
    "superType": null,
    "rarity": "Common",
    "domain": [
-    "Chaos"
+    "Fury"
    ],
    "energy": "2",
    "power": null,
@@ -1311,10 +1614,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Unit",
    "superType": null,
    "rarity": "Uncommon",
-   "domain": [],
+   "domain": [
+    "Fury"
+   ],
    "energy": "6",
    "power": "1",
    "might": "3",
@@ -2927,7 +3232,7 @@
    "superType": null,
    "rarity": "Common",
    "domain": [
-    "Body"
+    "Fury"
    ],
    "energy": "3",
    "power": null,
@@ -3755,7 +4060,7 @@
    "superType": null,
    "rarity": "Common",
    "domain": [
-    "Chaos"
+    "Calm"
    ],
    "energy": "2",
    "power": null,
@@ -4228,7 +4533,7 @@
    "superType": null,
    "rarity": "Common",
    "domain": [
-    "Chaos"
+    "Fury"
    ],
    "energy": "3",
    "power": "1",
@@ -4550,7 +4855,7 @@
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
-    "Body"
+    "Order"
    ],
    "energy": "3",
    "power": "1",
@@ -4600,7 +4905,7 @@
    "superType": null,
    "rarity": "Rare",
    "domain": [
-    "Fury"
+    "Chaos"
    ],
    "energy": "1",
    "power": null,
@@ -5643,7 +5948,7 @@
    "superType": null,
    "rarity": "Epic",
    "domain": [
-    "Fury"
+    "Mind"
    ],
    "energy": "8",
    "power": "2",
@@ -5752,7 +6057,7 @@
    "superType": null,
    "rarity": "Rare",
    "domain": [
-    "Mind"
+    "Fury"
    ],
    "energy": "4",
    "power": "2",
@@ -7765,7 +8070,7 @@
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
-    "Fury"
+    "Chaos"
    ],
    "energy": "3",
    "power": null,
@@ -7868,7 +8173,7 @@
    "superType": null,
    "rarity": "Rare",
    "domain": [
-    "Chaos"
+    "Fury"
    ],
    "energy": "4",
    "power": "1",
@@ -8167,7 +8472,7 @@
    "superType": null,
    "rarity": "Common",
    "domain": [
-    "Fury"
+    "Chaos"
    ],
    "energy": "4",
    "power": null,
@@ -9451,7 +9756,7 @@
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
-    "Fury"
+    "Body"
    ],
    "energy": "6",
    "power": null,
@@ -9791,10 +10096,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Unit",
    "superType": null,
    "rarity": "Common",
-   "domain": [],
+   "domain": [
+    "Calm"
+   ],
    "energy": "2",
    "power": null,
    "might": "2",
@@ -10732,10 +11039,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Spell",
    "superType": null,
    "rarity": "Common",
-   "domain": [],
+   "domain": [
+    "Mind"
+   ],
    "energy": "3",
    "power": null,
    "might": null,
@@ -12886,7 +13195,7 @@
    "superType": null,
    "rarity": "Rare",
    "domain": [
-    "Calm"
+    "Mind"
    ],
    "energy": "5",
    "power": "1",
@@ -14566,7 +14875,7 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Spell",
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
@@ -14695,10 +15004,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Spell",
    "superType": null,
    "rarity": "Rare",
-   "domain": [],
+   "domain": [
+    "Calm"
+   ],
    "energy": "1",
    "power": "2",
    "might": null,
@@ -15037,10 +15348,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Unit",
    "superType": null,
    "rarity": "Common",
-   "domain": [],
+   "domain": [
+    "Mind"
+   ],
    "energy": "4",
    "power": null,
    "might": "1",
@@ -19996,7 +20309,7 @@
    "superType": null,
    "rarity": "Rare",
    "domain": [
-    "Fury"
+    "Chaos"
    ],
    "energy": "4",
    "power": "1",
@@ -21719,7 +22032,7 @@
    "superType": null,
    "rarity": "Common",
    "domain": [
-    "Order"
+    "Body"
    ],
    "energy": "1",
    "power": null,
@@ -22320,10 +22633,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Spell",
    "superType": null,
    "rarity": "Common",
-   "domain": [],
+   "domain": [
+    "Order"
+   ],
    "energy": "3",
    "power": null,
    "might": null,
@@ -23350,7 +23665,7 @@
    "superType": null,
    "rarity": "Common",
    "domain": [
-    "Calm"
+    "Body"
    ],
    "energy": "1",
    "power": null,
@@ -23586,10 +23901,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Unit",
    "superType": null,
    "rarity": "Uncommon",
-   "domain": [],
+   "domain": [
+    "Chaos"
+   ],
    "energy": "5",
    "power": "1",
    "might": "5",
@@ -24525,10 +24842,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Gear",
    "superType": null,
    "rarity": "Common",
-   "domain": [],
+   "domain": [
+    "Order"
+   ],
    "energy": "2",
    "power": "1",
    "might": "1",
@@ -25144,10 +25463,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Spell",
    "superType": null,
    "rarity": "Rare",
-   "domain": [],
+   "domain": [
+    "Order"
+   ],
    "energy": "7",
    "power": "1",
    "might": null,
@@ -27209,7 +27530,7 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Spell",
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
@@ -27516,7 +27837,7 @@
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
-    "Chaos"
+    "Fury"
    ],
    "energy": "1",
    "power": null,
@@ -27929,10 +28250,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Spell",
    "superType": null,
    "rarity": "Common",
-   "domain": [],
+   "domain": [
+    "Fury"
+   ],
    "energy": "4",
    "power": "1",
    "might": null,
@@ -32128,7 +32451,7 @@
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
-    "Order"
+    "Mind"
    ],
    "energy": "9",
    "power": "1",
@@ -33101,7 +33424,7 @@
    "superType": null,
    "rarity": "Uncommon",
    "domain": [
-    "Body"
+    "Chaos"
    ],
    "energy": "3",
    "power": "1",
@@ -36367,10 +36690,12 @@
    "subtitle": null,
    "set": "RAD",
    "setName": "Radiance",
-   "type": "",
+   "type": "Gear",
    "superType": null,
    "rarity": "Epic",
-   "domain": [],
+   "domain": [
+    "Fury"
+   ],
    "energy": "4",
    "power": "1",
    "might": null,

@@ -24,6 +24,11 @@ Spiritforged, Unleashed, Vendetta and Radiance). The site merges alternate-art a
 printings into one flashcard per card and leaves out basic runes.
 Card images are loaded from Riot's servers, so they need an internet connection.
 
+The gallery's own data has gaps for some cards. On 6 December 2026, 30 Radiance cards had a missing or
+wrong domain and 13 had no card type. `scripts/repair-cards.mjs` corrects these (collector numbers are
+grouped by domain, and the image description names the type) and lists every change under
+`corrections` in `data/cards.json`.
+
 To refresh after a new set (needs Node 18+):
 
     node scripts/fetch-cards.mjs

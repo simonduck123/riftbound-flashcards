@@ -9,6 +9,7 @@
 import { writeFile, mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { repairCards } from "./repair-cards.mjs";
 
 const SOURCE_URLS = [
   "https://riftbound.leagueoflegends.com/en-us/card-gallery/",
@@ -63,6 +64,12 @@ const superTypes = (t) => {
   return s.label || String(s);
 };
 
+// Some gallery entries have no card type. The image description still names it ("Riftbound Spell: ...").
+function typeFromAltText(c) {
+  const m = (c.cardImage?.accessibilityText || "").match(/^Riftbound (Unit|Spell|Gear|Legend|Battlefield|Rune):/);
+  return m ? m[1] : "";
+}
+
 function mapCard(c) {
   return {
     id: c.id,
@@ -72,7 +79,7 @@ function mapCard(c) {
     subtitle: c.subtitle || null,
     set: c.set?.value?.id ?? null,
     setName: c.set?.value?.label ?? null,
-    type: (c.cardType?.type || []).map((t) => t.label).join("/"),
+    type: (c.cardType?.type || []).map((t) => t.label).join("/") || typeFromAltText(c),
     superType: superTypes(c.cardType),
     rarity: val(c.rarity),
     domain: list(c.domain),
@@ -103,12 +110,15 @@ for (const c of items) {
   cards.push(mapCard(c));
 }
 
+const corrections = repairCards(cards);
+
 const payload = {
   source: "Official Riftbound card gallery (Riot Games)",
   sourceUrl: url,
   retrieved: new Date().toISOString(),
   imgPrefix: IMG_PREFIX,
   count: cards.length,
+  corrections,
   cards,
 };
 
@@ -120,3 +130,7 @@ const bySet = {};
 cards.forEach((c) => (bySet[c.setName] = (bySet[c.setName] || 0) + 1));
 console.log(`Saved ${cards.length} card printings from ${url}`);
 console.table(bySet);
+if (corrections.length) {
+  console.log(`Corrected ${corrections.length} values the gallery had missing or wrong:`);
+  console.table(corrections);
+}
