@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riftbound Flashcards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Riftbound <span>Flashcards</span></div>
+    <div class="topright">
+      <div class="topstats" id="topstats"></div>
+      <div class="account" id="account" hidden>
+        <span id="syncStatus"></span>
+        <span id="userName"></span>
+        <button class="ghost" id="signIn">Sign in with Google</button>
+        <button class="ghost" id="signOut" hidden>Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="filters">
+    <div class="filter-row">
+      <input type="search" id="search" placeholder="Search name, text or tag…" autocomplete="off">
+      <button class="ghost" id="resetFilters">Clear filters</button>
+    </div>
+    <div id="filterGroups"></div>
+  </section>
+
+  <main>
+    <div class="study-controls">
+      <label>Front shows
+        <select id="frontMode">
+          <option value="name">Card name</option>
+          <option value="text">Card text (guess the name)</option>
+          <option value="art">Card image</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="showImage" checked> Card image on back</label>
+      <label>Study
+        <select id="studyMode">
+          <option value="daily">Daily review (due + new)</option>
+          <option value="all">All cards (free practice)</option>
+        </select>
+      </label>
+      <label id="newPerDayWrap">New cards per day <input type="number" id="newPerDay" min="0" max="999" step="5"></label>
+      <button class="ghost" id="restartDeck">Shuffle and restart</button>
+    </div>
+
+    <div class="session-bar"><div id="sessionFill"></div></div>
+    <div class="session-label" id="sessionLabel"></div>
+
+    <div class="flashcard" id="flashcard" tabindex="0"></div>
+
+    <div class="study-actions">
+      <button class="btn flip" id="btnFlip">Show answer <kbd>Space</kbd></button>
+      <button class="btn g1" id="btnGrade1" hidden>Again <kbd>1</kbd><small></small></button>
+      <button class="btn g2" id="btnGrade2" hidden>Hard <kbd>2</kbd><small></small></button>
+      <button class="btn g3" id="btnGrade3" hidden>Good <kbd>3</kbd><small></small></button>
+      <button class="btn g4" id="btnGrade4" hidden>Easy <kbd>4</kbd><small></small></button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p id="sourceLine"></p>
+    <p>Riftbound Flashcards isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    <p><button class="ghost" id="resetProgress">Reset my progress</button></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="data/cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
