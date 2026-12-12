@@ -30,7 +30,15 @@
 
   <main>
     <div class="study-controls">
-      <label>Front shows
+      <label>Mode
+        <select id="quizMode">
+          <option value="off">Flashcards</option>
+          <option value="power">Guess the Power cost</option>
+          <option value="might">Guess a unit's Might</option>
+          <option value="text">Guess the card text</option>
+        </select>
+      </label>
+      <label id="frontModeWrap">Front shows
         <select id="frontMode">
           <option value="name">Card name</option>
           <option value="text">Card text (guess the name)</option>
@@ -38,7 +46,7 @@
         </select>
       </label>
       <label class="check"><input type="checkbox" id="showImage" checked> Card image on back</label>
-      <label>Study
+      <label id="studyModeWrap">Study
         <select id="studyMode">
           <option value="daily">Daily review (due + new)</option>
           <option value="all">All cards (free practice)</option>
@@ -52,6 +60,8 @@
     <div class="session-label" id="sessionLabel"></div>
 
     <div class="flashcard" id="flashcard" tabindex="0"></div>
+
+    <div class="choices" id="choices" hidden></div>
 
     <div class="study-actions">
       <button class="btn flip" id="btnFlip">Show answer <kbd>Space</kbd></button>

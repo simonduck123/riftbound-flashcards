@@ -11,8 +11,14 @@ A small site for learning Riftbound cards. Open `index.html` in a browser. No in
 - "Daily review" shows the cards due today plus a set number of new ones (20 by default).
   "All cards" is free practice and does not change the schedule of cards that are not due yet.
 - Filters: set, domain, type, rarity, and a text search. Picking several values in one row shows cards matching any of them.
+- Quiz modes (pick them under "Mode"): guess a card's Power cost, guess a unit's Might, or guess a card's
+  text. The rest of the card is shown and the hidden part is asked as a four-option multiple choice question.
+  Wrong answers come from other cards: values printed on similar cards (same type, Energy cost within 1),
+  and text from cards of the same type and domain. The card image appears once you answer, since it shows
+  the answer. Missed cards come back a few cards later. Quizzes use the filters but do not change your
+  review schedule. A card with no Power cost printed counts as 0 Power.
 - Progress is saved in your browser (localStorage).
-- Keys: Space flips, 1 to 4 rate the card.
+- Keys: Space flips, 1 to 4 rate the card. In a quiz, 1 to 4 pick an answer and Space goes to the next card.
 
 ## Card data
 
