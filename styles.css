@@ -69,6 +69,29 @@ button, select, input { font: inherit; color: inherit; }
 .btn.good:not(:disabled) { border-color: var(--calm); }
 .btn.flip { background: var(--accent); border-color: var(--accent); color: #1a1408; }
 kbd { font: 12px ui-monospace, monospace; border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; margin-left: 6px; opacity: .6; }
+/* quiz modes */
+.flashcard.quiz { cursor: default; }
+.quiz-wrap { width: 100%; }
+.quiz-prompt { color: var(--accent); font-weight: 600; font-size: 15px; text-transform: uppercase; letter-spacing: .6px; margin-bottom: 14px; }
+.verdict { border-radius: 8px; padding: 6px 12px; margin-bottom: 14px; font-weight: 600; }
+.verdict.right { background: color-mix(in srgb, var(--calm) 22%, transparent); }
+.verdict.wrong { background: color-mix(in srgb, var(--fury) 22%, transparent); }
+.stat.asked { border-color: var(--accent); }
+.secret { color: var(--accent); }
+.rules.hidden-text { border: 1px dashed var(--accent); border-radius: 10px; padding: 14px; text-align: center; color: var(--muted); }
+.rules.hidden-text .secret { display: block; font-size: 26px; }
+.rules.asked { border-left: 3px solid var(--accent); padding-left: 12px; }
+.choices { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 16px; }
+.choices.text { grid-template-columns: 1fr; }
+.choice { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 22px; }
+.choice kbd { margin: 0; flex: none; }
+.choices.text .choice { justify-content: flex-start; text-align: left; font-size: 15px; font-weight: 400; padding: 12px 14px; }
+.choices.text .choice-body p:last-child, .choices.text .choice-body ul:last-child { margin-bottom: 0; }
+.choice:not(:disabled):hover { border-color: var(--accent); }
+.choice:disabled { cursor: default; opacity: 1; }
+.choice.right { border-color: var(--calm); background: color-mix(in srgb, var(--calm) 22%, var(--panel2)); }
+.choice.wrong { border-color: var(--fury); background: color-mix(in srgb, var(--fury) 22%, var(--panel2)); }
+.choice.dim { opacity: .45; }
 .footer { color: var(--muted); font-size: 12px; padding-bottom: 30px; }
 .footer a { color: var(--muted); }
 .fatal { max-width: 640px; margin: 60px auto; padding: 24px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
@@ -78,6 +101,7 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid currentColor; border
   .group { flex-direction: column; gap: 4px; }
   .card-name { font-size: 28px; }
   kbd { display: none; }
+  .choices { grid-template-columns: repeat(2, 1fr); }
 }
 .front-kind { color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 8px; }
 .btn small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); margin-top: 2px; }
@@ -90,3 +114,4 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid currentColor; border
 .account { display: flex; align-items: center; gap: 10px; font-size: 14px; flex-wrap: wrap; justify-content: flex-end; }
 .account[hidden], .account button[hidden] { display: none; }
 #syncStatus { color: var(--muted); font-size: 13px; }
+#frontModeWrap[hidden], #studyModeWrap[hidden], .choices[hidden] { display: none; }
